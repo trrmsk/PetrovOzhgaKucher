@@ -1,12 +1,12 @@
-"""Пакет integrators: операции над объектами задачи.
+"""Пакет visualization: построение графиков.
 
-Часть 2 — Ожга Даниил.
-Содержит поле скоростей, таблицу Бутчера и явный метод Рунге–Кутты.
+Часть 3 — Кучер Андрей.
+Траектории, деформация тела, поля скоростей и линии тока.
 """
 
-from .velocity_field import VelocityField, Variant9Field
-from .butcher import ButcherTableau, TABLE5
-from .runge_kutta import RungeKuttaSolver
+from .plots import (plot_trajectories, plot_body_shapes,
+                    plot_field_and_streamlines,
+                    plot_trajectory_vs_streamline)
 
-__all__ = ["VelocityField", "Variant9Field", "ButcherTableau", "TABLE5",
-           "RungeKuttaSolver"]
+__all__ = ["plot_trajectories", "plot_body_shapes",
+           "plot_field_and_streamlines", "plot_trajectory_vs_streamline"]
