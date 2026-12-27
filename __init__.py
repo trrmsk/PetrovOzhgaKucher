@@ -1,11 +1,12 @@
-"""Пакет geometry: классы, описывающие объекты задачи.
+"""Пакет integrators: операции над объектами задачи.
 
-Часть 1 — Петров Никита.
-Содержит классы материальной точки, траектории и тела (квадрата).
+Часть 2 — Ожга Даниил.
+Содержит поле скоростей, таблицу Бутчера и явный метод Рунге–Кутты.
 """
 
-from .point import MaterialPoint
-from .trajectory import Trajectory
-from .body import Body, Square
+from .velocity_field import VelocityField, Variant9Field
+from .butcher import ButcherTableau, TABLE5
+from .runge_kutta import RungeKuttaSolver
 
-__all__ = ["MaterialPoint", "Trajectory", "Body", "Square"]
+__all__ = ["VelocityField", "Variant9Field", "ButcherTableau", "TABLE5",
+           "RungeKuttaSolver"]
